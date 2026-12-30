@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light" data-v="4.1.0">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0E647D" />
+  <meta name="description" content="نهج البلاغة كاملا مع شروحه وإعرابه، ومكتبة الإمام علي، ومكتب للباحث والخطيب، يعمل بدون إنترنت" />
+  <title>نهج البلاغة التفاعلي</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png" />
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="./css/fonts.css" />
+  <link rel="stylesheet" href="./css/styles.css" />
+  <script>
+    window.NAHJ = { raw: {} };
+    window.NAHJ_PUT = function (ch, key, obj) { (NAHJ.raw[ch] = NAHJ.raw[ch] || {})[key] = obj; };
+    try { var s = JSON.parse(localStorage.getItem('nahj_state_v3') || '{}'), t = s.theme || 'light';
+      if (t === 'auto') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+</head>
+<body>
+  <div id="splash" class="splash" role="dialog" aria-label="شاشة الترحيب">
+    <div class="splash-in">
+      <svg class="splash-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="شعار نهج البلاغة التفاعلي"> <defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#127A97"/><stop offset="1" stop-color="#0A4859"/></linearGradient></defs> <rect width="512" height="512" rx="112" fill="url(#lg1)"/> <path fill="#7FB7C7" d="M160 238C160 196 122 170 66 132C61 129 56 132 56 137V438C56 444 61 447 66 445L160 408Z"/> <path fill="#7FB7C7" d="M352 238C352 196 390 170 446 132C451 129 456 132 456 137V438C456 444 451 447 446 445L352 408Z"/> <path class="dl" fill="#FFFFFF" d="M180 236C180 190 146 164 90 118C86 114 80 117 80 123V424C80 430 85 433 90 431L180 398Z"/> <path class="dr" fill="#FFFFFF" d="M332 236C332 190 366 164 422 118C426 114 432 117 432 123V424C432 430 427 433 422 431L332 398Z"/> <path class="dg" fill="#FF6065" d="M256 108C268 152 312 172 312 236V398H200V236C200 172 244 152 256 108Z"/> <circle class="dg" cx="256" cy="82" r="12" fill="#FF6065"/></svg>
+      <h1>نهج البلاغة التفاعلي</h1>
+      <p>الكتاب وشروحه، ومكتبة الإمام، ومكتب الباحث والخطيب</p>
+      <div class="splash-bar"><i></i></div>
+      <div class="splash-dev">
+        <span class="zain zain-anim"><svg viewBox="1000 21000 115400 32500" role="img" aria-label="Zain"><polygon fill="#FF6065" points="1502.76,21489.12 11858.86,34598.56 12516.38,33831.44 12516.38,27475.39 29721.49,27584.98 15310.85,44735.34 21064.14,44790.14 38707.63,26817.87 38707.63,21489.12"/><polygon class="zt" fill="#0E647D" points="39282.97,52926.99 28926.88,39817.55 28269.36,40584.66 28269.36,46940.72 11064.24,46831.12 25474.88,29680.76 19721.59,29625.97 2078.11,47598.24 2078.11,52926.99"/><polygon class="zt" fill="#0E647D" points="88837.45,52926.99 95007.12,52926.99 95007.12,33110.47 110432.9,52933.86 115883.37,52926.99 115883.37,22194.77 109713.7,22194.77 109713.7,41958.31 94322.22,22194.77 88837.45,22194.77"/><polygon fill="#FF6065" points="41876.85,52926.99 56478.93,22194.77 62759.65,22194.77 48664.12,52926.99"/><polygon class="zt" fill="#0E647D" points="77293.59,52926.99 62759.65,22194.77 59540.76,29212.9 64985.73,41023.41 54136.79,40995.12 51727.52,46247.99 67287.24,46249.81 70403.82,52926.99"/><polygon class="zt" fill="#0E647D" points="86243.57,33785.18 86243.57,52926.99 79887.48,52926.99 79887.48,27886.55"/><polygon fill="#FF6065" points="79887.48,22194.77 86243.57,22194.77 86243.57,31065.64 79887.48,25167.01"/></svg></span>
+        <span>تصميم وتطوير: زين العابدين البهادلي<br /><bdi dir="ltr">07901327798</bdi></span>
+      </div>
+      <small>اضغط للتخطي · الإصدار 4.1.0</small>
+    </div>
+  </div>
+
+  <header class="top">
+    <div class="top-in">
+      <a class="brand" href="#/home" aria-label="الرئيسية">
+        <svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" aria-hidden="true"> <defs><linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#127A97"/><stop offset="1" stop-color="#0A4859"/></linearGradient></defs> <rect width="512" height="512" rx="112" fill="url(#lg2)"/> <path fill="#7FB7C7" d="M160 238C160 196 122 170 66 132C61 129 56 132 56 137V438C56 444 61 447 66 445L160 408Z"/> <path fill="#7FB7C7" d="M352 238C352 196 390 170 446 132C451 129 456 132 456 137V438C456 444 451 447 446 445L352 408Z"/> <path class="dl" fill="#FFFFFF" d="M180 236C180 190 146 164 90 118C86 114 80 117 80 123V424C80 430 85 433 90 431L180 398Z"/> <path class="dr" fill="#FFFFFF" d="M332 236C332 190 366 164 422 118C426 114 432 117 432 123V424C432 430 427 433 422 431L332 398Z"/> <path class="dg" fill="#FF6065" d="M256 108C268 152 312 172 312 236V398H200V236C200 172 244 152 256 108Z"/> <circle class="dg" cx="256" cy="82" r="12" fill="#FF6065"/></svg>
+        <span><b>نهج البلاغة</b><small>التفاعلي</small></span>
+      </a>
+      <span class="zain zain-live" data-zain title="Zain"></span>
+      <nav class="nav-top" aria-label="التنقل" id="nav-top"></nav>
+      <div class="top-act">
+        <button class="ib" data-act="search" aria-label="بحث"></button>
+        <button class="ib" data-act="settings" aria-label="الإعدادات"></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="view" tabindex="-1"></main>
+
+  <footer class="foot">
+    <span class="zain" data-zain></span>
+    <p>تصميم وتطوير: زين العابدين البهادلي · <a href="tel:07901327798"><bdi dir="ltr">07901327798</bdi></a></p>
+    <p><a href="#/about">حول البرنامج والمصادر</a></p>
+  </footer>
+  <div class="print-foot">نهج البلاغة التفاعلي · تصميم وتطوير: زين العابدين البهادلي · 07901327798</div>
+
+  <nav class="nav-bot" aria-label="التنقل السفلي" id="nav-bot"></nav>
+
+  <div id="pop" class="pop" role="dialog" aria-label="معنى الكلمة" hidden></div>
+  <div id="sheet" class="sheet" hidden><div class="sheet-in" role="dialog" aria-modal="true"></div></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <noscript>هذا البرنامج يحتاج تفعيل JavaScript.</noscript>
+
+  <script src="./js/boot.js"></script>
+  <script>NAHJ.boot();</script>
+</body>
+</html>
